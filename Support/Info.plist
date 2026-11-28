@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>Duet</string>
+  <key>CFBundleDisplayName</key><string>Duet</string>
+  <key>CFBundleIdentifier</key><string>nz.co.hippiecampus.duet</string>
+  <key>CFBundleVersion</key><string>1.0</string>
+  <key>CFBundleShortVersionString</key><string>1.0</string>
+  <key>CFBundleExecutable</key><string>Duet</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>LSMinimumSystemVersion</key><string>12.0</string>
+  <key>NSMicrophoneUsageDescription</key><string>Duet streams your microphone raw to the person you connect with — that's the whole point.</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>CFBundleURLTypes</key>
+  <array><dict>
+    <key>CFBundleURLName</key><string>nz.co.hippiecampus.duet.join</string>
+    <key>CFBundleURLSchemes</key><array><string>duet</string></array>
+  </dict></array>
+</dict>
+</plist>

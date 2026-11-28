@@ -2,3 +2,5 @@ duet
 *.pcm
 *.log
 probe
+build/
+Duet-1.0.zip
