@@ -157,6 +157,7 @@ final class UDP {
 }
 
 // MARK: - main
+setvbuf(stdout, nil, _IOLBF, 0)
 let cfg = parseArgs()
 let eng = Engine()
 let net = UDP()

@@ -4,11 +4,13 @@ Raw real-time audio between two people. No DSP, no noise gate, no meeting lobby 
 mic to speaker as if two amps share a cable. Built to stop fighting Zoom/Teams
 compressors when playing music or instruments with someone.
 
-## Status (v0, 28 Nov 2026)
-- Core pipeline proven: capture-agnostic 48kHz mono PCM16, 20ms datagrams over UDP,
-  jitter-buffered playback / file sink. Loopback test: 192000→192000 bytes, sample
-  error 0.0 (bit-perfect).
-- Binary: `swiftc -O Sources/main.swift -o duet -framework AVFoundation -framework Network`
+## Status (v1-punch, 28 Nov 2026)
+- **Cross-machine verified:** iMac → Mac mini over Tailscale, firewall hole-punched:
+  192000/192000 bytes, `cmp` = identical (bit-perfect), tailnet RTT 1.16ms, 0% loss.
+- `duet-punch` (Sources/punch.swift) is the working transport: POSIX UDP bound socket +
+  'P' ping punch (20Hz for 2s, then keepalive) — macOS application firewall never sees a
+  pure inbound flow, so no admin/entitlements needed. Build:
+  `swiftc -O Sources/punch.swift -o duet-punch -framework AVFoundation`
 
 ## Usage
     ./duet --listen 5601                  # receive → speakers
