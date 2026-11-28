@@ -1,5 +1,8 @@
 # duet
 
+**Download the app:** https://github.com/dennis731/duet-audio-link/releases/latest
+(Unzip → right-click Open first time → allow microphone. macOS 12+, Intel & Apple Silicon.)
+
 Raw real-time audio between two people. No DSP, no noise gate, no meeting lobby —
 mic to speaker as if two amps share a cable. Built to stop fighting Zoom/Teams
 compressors when playing music or instruments with someone.
